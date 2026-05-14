@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pesquisa Rissul</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+    <!-- Style -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <img src="https://superrissul.vtexassets.com/assets/vtex/assets-builder/superrissul.template-agenciam3/2.1.70/imgs/logo_rissul___bcbda32d1c05a254285e5f2cf8623dd4.png" alt="Rissul" class="logo">
+    </header>
+
+    <main>
+        <!-- Intro Step -->
+        <div id="intro-step" class="text-center" style="margin-top: 10vh;">
+            <h1 style="font-family: 'Plus Jakarta Sans', sans-serif; font-size: 3rem; margin-bottom: 1.5rem; line-height: 1.1;">
+                Sua opinião ajuda a fazer um <span style="color: var(--primary);">Rissul ainda melhor.</span>
+            </h1>
+            <p style="color: var(--on-surface-variant); font-size: 1.25rem; margin-bottom: 3rem;">
+                Em poucos cliques, você transforma a nossa experiência
+            </p>
+            <button id="btn-start" class="btn-primary" style="width: auto; padding: 1rem 3rem; margin: 0 auto;">
+                Começar Pesquisa 
+            </button>
+        </div>
+
+        <div id="survey-content">
+            <!-- Question 01: NPS -->
+            <div id="q1" class="step-card">
+                <div class="step-header">
+                    <span class="step-number">01</span>
+                    <h3 class="step-title">Em uma escala de 0 a 5, o quanto você recomendaria o nosso e-commerce para um amigo ou familiar?</h3>
+                </div>
+                <div class="rating-container" data-field="nps">
+                    <button class="nps-btn" data-value="0">0</button>
+                    <button class="nps-btn" data-value="1">1</button>
+                    <button class="nps-btn" data-value="2">2</button>
+                    <button class="nps-btn" data-value="3">3</button>
+                    <button class="nps-btn" data-value="4">4</button>
+                    <button class="nps-btn" data-value="5">5</button>
+                </div>
+                <div class="rating-labels">
+                    <span>Não recomendaria</span>
+                    <span>Recomendaria muito</span>
+                </div>
+
+                <div id="nps-comment-section" class="comment-section">
+                    <p class="comment-label">Conte-nos brevemente o que motivou esta nota</p>
+                    <textarea id="npsComment" class="input-field" placeholder="Escreva aqui..."></textarea>
+                    <button class="btn-next-question" data-target="q2">
+                        Próxima pergunta →
+                    </button>
+                </div>
+            </div>
+
+            <!-- Question 02: Facilitade -->
+            <div id="q2" class="step-card">
+                <div class="step-header">
+                    <span class="step-number">02</span>
+                    <h3 class="step-title">Como você avalia a facilidade para encontrar os produtos que procurava?</h3>
+                </div>
+                <div class="rating-container" data-field="easeOfFinding">
+                    <button class="nps-btn" data-value="0">0</button>
+                    <button class="nps-btn" data-value="1">1</button>
+                    <button class="nps-btn" data-value="2">2</button>
+                    <button class="nps-btn" data-value="3">3</button>
+                    <button class="nps-btn" data-value="4">4</button>
+                    <button class="nps-btn" data-value="5">5</button>
+                </div>
+                <div class="rating-labels">
+                    <span>Muito difícil</span>
+                    <span>Muito fácil</span>
+                </div>
+
+                <div id="ease-comment-section" class="comment-section">
+                    <p class="comment-label">Poderia nos dizer qual item não encontrou ou o que dificultou sua busca?</p>
+                    <textarea id="missingItem" class="input-field" placeholder="Escreva aqui..."></textarea>
+                    <button class="btn-next-question" data-target="q3">
+                        Próxima pergunta →
+                    </button>
+                </div>
+            </div>
+
+            <!-- Question 03: Checkout -->
+            <div id="q3" class="step-card">
+                <div class="step-header">
+                    <span class="step-number">03</span>
+                    <h3 class="step-title">Como você avalia o processo de fechamento do pedido (carrinho, cupons e pagamento)?</h3>
+                </div>
+                <div class="rating-container" data-field="checkoutExperience">
+                    <button class="nps-btn" data-value="0">0</button>
+                    <button class="nps-btn" data-value="1">1</button>
+                    <button class="nps-btn" data-value="2">2</button>
+                    <button class="nps-btn" data-value="3">3</button>
+                    <button class="nps-btn" data-value="4">4</button>
+                    <button class="nps-btn" data-value="5">5</button>
+                </div>
+                <div class="rating-labels">
+                    <span>Muito insatisfeito</span>
+                    <span>Muito satisfeito</span>
+                </div>
+
+                <div id="checkout-comment-section" class="comment-section">
+                    <p class="comment-label">Conte-nos brevemente o que motivou esta nota</p>
+                    <textarea id="checkoutComment" class="input-field" placeholder="Escreva aqui..."></textarea>
+                    <button class="btn-next-question" data-target="q4">
+                        Próxima pergunta →
+                    </button>
+                </div>
+            </div>
+
+            <!-- Question 04: Entrega e Itens -->
+            <div id="q4" class="step-card">
+                <div class="step-header">
+                    <span class="step-number">04</span>
+                    <h3 class="step-title">Como você avalia os tópicos abaixo?</h3>
+                </div>
+
+                <div style="margin-bottom: 2rem;">
+                    <p style="font-size: 0.75rem; font-weight: 700; color: rgba(90, 65, 54, 0.5); text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 1rem;">Sobre a entrega/retirada</p>
+                    <div class="rating-container" data-field="deliveryRating">
+                        <button class="nps-btn" data-value="0">0</button>
+                        <button class="nps-btn" data-value="1">1</button>
+                        <button class="nps-btn" data-value="2">2</button>
+                        <button class="nps-btn" data-value="3">3</button>
+                        <button class="nps-btn" data-value="4">4</button>
+                        <button class="nps-btn" data-value="5">5</button>
+                    </div>
+                </div>
+
+                <div>
+                    <p style="font-size: 0.75rem; font-weight: 700; color: rgba(90, 65, 54, 0.5); text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 1rem;">Sobre a qualidade/integridade dos produtos</p>
+                    <div class="rating-container" data-field="itemsRating">
+                        <button class="nps-btn" data-value="0">0</button>
+                        <button class="nps-btn" data-value="1">1</button>
+                        <button class="nps-btn" data-value="2">2</button>
+                        <button class="nps-btn" data-value="3">3</button>
+                        <button class="nps-btn" data-value="4">4</button>
+                        <button class="nps-btn" data-value="5">5</button>
+                    </div>
+                </div>
+
+                <div id="delivery-comment-section" class="comment-section">
+                    <p class="comment-label">Poderia nos contar o que podemos melhorar?</p>
+                    <textarea id="deliveryComment" class="input-field" placeholder="Seu comentário..."></textarea>
+                    <button class="btn-next-question" data-target="contact-step">
+                        Próxima etapa →
+                    </button>
+                </div>
+
+                <div id="btn-continue-container" style="margin-top: 2rem;">
+                    <button id="btn-continue" class="btn-primary" disabled>
+                        Tudo certo, continuar
+                    </button>
+                </div>
+            </div>
+
+            <!-- Pre-Submit Step (Identificação) -->
+            <div id="contact-step" class="step-card">
+                <div class="step-header">
+                    <span class="step-number">05</span>
+                    <h3 class="step-title">Gostaria de se identificar e ganhar um cupom de desconto diretamente no seu email?</h3>
+                </div>
+                <p style="font-size: 0.875rem; color: var(--on-surface-variant); margin-bottom: 1.5rem;">
+                    Poderemos entrar em contato caso necessário para entender melhor sua avaliação.
+                </p>
+
+                <form id="survey-form" class="space-y-4">
+                    <div style="margin-bottom: 1rem;">
+                        <input type="text" id="userName" class="input-field" placeholder="Seu Nome Completo">
+                    </div>
+                    <div style="margin-bottom: 1rem;">
+                        <input type="email" id="userEmail" class="input-field" placeholder="Seu melhor e-mail">
+                    </div>
+                    <div style="margin-bottom: 1rem;">
+                        <input type="tel" id="userPhone" class="input-field" placeholder="(00) 00000-0000">
+                    </div>
+
+                    <button type="submit" class="btn-primary" style="margin-top: 2rem;">
+                        ENVIAR AVALIAÇÃO
+                    </button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Success Step -->
+        <div id="success-step" class="success-card">
+            <div class="check-icon">✓</div>
+            <h1 style="font-family: 'Plus Jakarta Sans', sans-serif; font-size: 2.5rem; margin-bottom: 1rem;">Obrigado!</h1>
+            <p style="color: var(--on-surface-variant); font-size: 1.125rem; margin-bottom: 2rem;">
+                Sua avaliação foi enviada com sucesso e nos ajudará a melhorar cada vez mais.
+            </p>
+        </div>
+    </main>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+</body>
+</html>
